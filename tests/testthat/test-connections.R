@@ -38,7 +38,8 @@ test_that("connect_clinical_data works with valid source", {
 
   db <- connect_clinical_data("cdisc_pilot")
 
-  expect_s3_class(db, "connectors")
+  # newer connector/S7 name the class "connector::connectors"; accept both
+  expect_true(inherits(db, c("connectors", "connector::connectors")))
   expect_true("adam" %in% names(db))
   expect_true("sdtm" %in% names(db))
 })
@@ -49,7 +50,8 @@ test_that("connect_clinical_data uses default source", {
   # Test default parameter (should be cdisc_pilot)
   db <- connect_clinical_data()
 
-  expect_s3_class(db, "connectors")
+  # newer connector/S7 name the class "connector::connectors"; accept both
+  expect_true(inherits(db, c("connectors", "connector::connectors")))
   expect_true("adam" %in% names(db))
   expect_true("sdtm" %in% names(db))
 })

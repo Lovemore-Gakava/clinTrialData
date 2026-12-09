@@ -1,3 +1,15 @@
+## Update (0.1.4)
+
+This release fixes the test ERROR on r-devel-linux-x86_64-debian-gcc,
+r-devel-linux-x86_64-fedora-clang and r-devel-linux-x86_64-fedora-gcc.
+
+Two tests in `tests/testthat/test-connections.R` used
+`expect_s3_class(db, "connectors")`. With newer versions of 'connector'/'S7'
+the class of the returned object is `"connector::connectors"`, so the check
+failed. The tests now accept either class name. No package code changed.
+
+---
+
 ## Resubmission (0.1.3)
 
 This is a resubmission fixing two issues flagged in the 0.1.2 pre-check.
