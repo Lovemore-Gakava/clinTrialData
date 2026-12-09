@@ -37,14 +37,9 @@ were removed in 0.1.2. The lock is now in-memory only via `.lock_env`.
 
 ## R CMD check results
 
-0 errors | 0 warnings | 2 notes
-
-- NOTE: "New submission / Package was archived on CRAN" — expected for a
-  resubmission after archival.
-- NOTE: "unable to verify current time" — local network issue; not
-  reproducible on CRAN infrastructure.
+0 errors | 0 warnings | 0 notes
 
 ## Test environments
 
-* Windows 11 x64, R 4.5.2 (local)
+* Windows 11 x64, R 4.6.1 (local), with 'connector' 1.1.0
 * GitHub Actions: Ubuntu (latest), macOS (latest), Windows (latest)
