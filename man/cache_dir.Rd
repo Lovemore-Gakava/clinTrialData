@@ -12,7 +12,7 @@ A character string with the path to the cache directory.
 \description{
 Returns the path to the local cache directory where downloaded clinical
 trial datasets are stored. The location follows the platform-specific
-user data directory convention via \code{\link[tools:userdir]{tools::R_user_dir()}}.
+user data directory convention via \code{\link[tools:R_user_dir]{tools::R_user_dir()}}.
 
 You can delete any subdirectory here to remove a cached dataset, or clear
 the entire directory to free disk space.
